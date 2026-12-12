@@ -16,8 +16,13 @@ jobs:
   check-feed:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      # This repo uses the SHA-256 git object format, which actions/checkout
+      # does not support, so we clone manually with the workflow token.
+      - name: Clone repository (SHA-256)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
 
       - name: Set up Python
         uses: actions/setup-python@v5
