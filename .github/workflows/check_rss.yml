@@ -12,9 +12,9 @@ jobs:
   check-feed:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Clone SHA-256 repository
+        run: |
+          git clone https://x-access-token:${{ github.token }}@https://github.com{{ github.repository }}.git .
 
       - name: Set up Python
         uses: actions/setup-python@v5
