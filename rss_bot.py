@@ -30,9 +30,9 @@ for rss_url in RSS_URLS:
         matched = [kw for kw in KEYWORDS if kw in text_to_search]
         if matched:
             msg = f"🚨 Match ({', '.join(matched)})\n\n{title}\n{link}"
+            api_url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
             requests.post(
-             f"https://telegram.org{BOT_TOKEN}/sendMessage",
-
+                api_url,
                 json={"chat_id": CHAT_ID, "text": msg}
             )
 
