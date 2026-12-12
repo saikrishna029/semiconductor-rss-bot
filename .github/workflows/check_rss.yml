@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -35,4 +37,4 @@ jobs:
           git config --local user.name "GitHub Action"
           git add seen_links.txt
           git commit -m "Update seen links" || exit 0
-          git push
+          git push origin main
