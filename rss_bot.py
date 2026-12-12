@@ -31,7 +31,8 @@ for rss_url in RSS_URLS:
         if matched:
             msg = f"🚨 Match ({', '.join(matched)})\n\n{title}\n{link}"
             requests.post(
-                f"https://telegram.org{BOT_TOKEN}/sendMessage",
+             f"https://telegram.org{BOT_TOKEN}/sendMessage",
+
                 json={"chat_id": CHAT_ID, "text": msg}
             )
 
