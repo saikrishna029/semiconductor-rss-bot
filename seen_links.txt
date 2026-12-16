@@ -187,6 +187,8 @@ https://www.digitimes.com/news/a20261215VL218/lg-display-display-robot-panel-ces
 https://www.digitimes.com/news/a20261215VL219/dram-samsung-sk-hynix-capacitor-design.html
 https://www.digitimes.com/news/a20261215VL220/nvidia-supply-chain-infrastructure-jensen-huang-demand.html
 https://www.digitimes.com/news/a20261215VL221/micron-2027-dram-price-cxmt.html
+https://www.digitimes.com/news/a20261215VL222/asic-ccl-revenue-growth-taiwan-monthly-tracker.html
+https://www.digitimes.com/news/a20261215VL223/revenue-taiwan-2026-growth-digitimes.html
 https://www.digitimes.com/news/a20261215VL224/sk-hynix-nand-data-ieee-production.html
 https://www.digitimes.com/news/a20261215VL225/dram-2028-omdia-2027-2026.html
 https://www.digitimes.com/news/a20261216PD200/asia-ccl-pcb-investment-bangkok.html
@@ -216,7 +218,9 @@ https://www.digitimes.com/news/a20261216PD228/nvidia-ceo-donald-trump-chips-jens
 https://www.digitimes.com/news/a20261216PD231/oracle-supply-chain-cash-flow-earnings.html
 https://www.digitimes.com/news/a20261216PD233/harvatek-revenue-2027-growth-led-packaging.html
 https://www.digitimes.com/news/a20261216PD234/copper-taiwan-supply-chain-electronics-taiwan-power-company.html
+https://www.digitimes.com/news/a20261216PD235/asic-shipments-2028-2027-financing.html
 https://www.digitimes.com/news/a20261216PD237/tsmc-texas-investment-taiwan-chips.html
+https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html
 https://www.digitimes.com/news/a20261216PD241/chips-xi-jinping-taiwan-donald-trump-tv.html
 https://www.digitimes.com/news/a20261216PR200/nvidia-infrastructure-investment-subsidiary-capacity.html
 https://www.digitimes.com/news/a20261216PR201/dai-nippon-printing-startup-robot-materials-security.html
@@ -238,7 +242,10 @@ https://www.digitimes.com/news/a20261216VL215/electronics-exports-equipment-tech
 https://www.digitimes.com/news/a20261216VL217/samsung-sk-hynix-g20-nand-equipment.html
 https://www.digitimes.com/news/a20261216VL218/sk-hynix-japan-memory-packaging-plant-subsidies-tsmc.html
 https://www.digitimes.com/news/a20261216VL220/donald-trump-nvidia-president-g20-chips.html
+https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html
+https://www.digitimes.com/news/a20261216VL224/revenue-yole-nand-ai-inference-nand-flash.html
 https://www.digitimes.com/news/a20261216VL225.html
+https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
 https://www.trendforce.com/presscenter/news/20261130-13330.html
