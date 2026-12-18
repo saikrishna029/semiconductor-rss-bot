@@ -75,6 +75,7 @@ https://www.digitimes.com/news/a20261214PD205/nand-ymtc-nand-flash-sales-wafer.h
 https://www.digitimes.com/news/a20261214PD206/data-shipping-development-manufacturing-market.html
 https://www.digitimes.com/news/a20261214PD207/taiwan-umc-tsmc-ase-2027.html
 https://www.digitimes.com/news/a20261214PD208/taiwan-quantum-computing-nstc-quantum-technology.html
+https://www.digitimes.com/news/a20261214PD209/quantum-computing-google-foxconn-microsoft-quantum.html
 https://www.digitimes.com/news/a20261214PD211/materials-2027-substrate-biomedical-foplp.html
 https://www.digitimes.com/news/a20261214PD212/realme-smartphone-mobile-gaming-brand-sales.html
 https://www.digitimes.com/news/a20261214PD213/hisense-laser-front-projector-performance-tv.html
@@ -274,6 +275,7 @@ https://www.digitimes.com/news/a20261217PD209/tsmc-texas-electricity-taiwan-chip
 https://www.digitimes.com/news/a20261217PD210/texas-tesla-spacex-austin-data.html
 https://www.digitimes.com/news/a20261217PD211/robot-physical-ai-hardware-adoption-security.html
 https://www.digitimes.com/news/a20261217PD212/robot-shipments-startup-investment-market.html
+https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html
 https://www.digitimes.com/news/a20261217PD214/2027-demand-plant-capacity-revenue.html
 https://www.digitimes.com/news/a20261217PD215/supply-chain-cross-strait-demand-market-taiwan.html
 https://www.digitimes.com/news/a20261217PD216/samsung-management-earnings-labor-performance.html
