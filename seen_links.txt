@@ -76,6 +76,7 @@ https://www.digitimes.com/news/a20261214PD206/data-shipping-development-manufact
 https://www.digitimes.com/news/a20261214PD207/taiwan-umc-tsmc-ase-2027.html
 https://www.digitimes.com/news/a20261214PD208/taiwan-quantum-computing-nstc-quantum-technology.html
 https://www.digitimes.com/news/a20261214PD209/quantum-computing-google-foxconn-microsoft-quantum.html
+https://www.digitimes.com/news/a20261214PD210/taiwan-investment-materials-hardware.html
 https://www.digitimes.com/news/a20261214PD211/materials-2027-substrate-biomedical-foplp.html
 https://www.digitimes.com/news/a20261214PD212/realme-smartphone-mobile-gaming-brand-sales.html
 https://www.digitimes.com/news/a20261214PD213/hisense-laser-front-projector-performance-tv.html
@@ -349,6 +350,7 @@ https://www.digitimes.com/news/a20261218PD221/taiwan-design-technology-tsmc-gaa.
 https://www.digitimes.com/news/a20261218PD223/apple-region-mobile-phone-apps-switch.html
 https://www.digitimes.com/news/a20261218PD224/healthcare-darwin-precisions-shipments-manufacturing-technology.html
 https://www.digitimes.com/news/a20261218PD229/ban-automakers-market-2026-security.html
+https://www.digitimes.com/news/a20261218PD236/apple-micron-supply-chain-partnership-5g.html
 https://www.digitimes.com/news/a20261218PD238/kioxia-ssd-toshiba-nand-business.html
 https://www.digitimes.com/news/a20261218VL200/micron-demand-nand-dram-shipments.html
 https://www.digitimes.com/news/a20261218VL201.html
@@ -376,8 +378,10 @@ https://www.digitimes.com/news/a20261218VL224/samsung-equipment-nand-nand-flash-
 https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html
 https://www.digitimes.com/news/a20261218VL226/huawei-2027-production-chips-capacity.html
 https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html
+https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html
 https://www.digitimes.com/news/a20261219VL200/entity-list-taiwan-nvidia-cloud-ubitus.html
 https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html
+https://www.digitimes.com/news/a20261219VL202.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
 https://www.trendforce.com/presscenter/news/20261130-13330.html
