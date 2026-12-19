@@ -255,8 +255,10 @@ https://www.digitimes.com/news/a20261216VL212/tesla-automotive-autonomous-drivin
 https://www.digitimes.com/news/a20261216VL213/tsmc-texas-taiwan-manufacturing-investment.html
 https://www.digitimes.com/news/a20261216VL214/nvidia-chairman-chips-supermicro-subsidiary.html
 https://www.digitimes.com/news/a20261216VL215/electronics-exports-equipment-technology-manufacturing.html
+https://www.digitimes.com/news/a20261216VL216/europe-materials-industrial-manufacturing-recycling.html
 https://www.digitimes.com/news/a20261216VL217/samsung-sk-hynix-g20-nand-equipment.html
 https://www.digitimes.com/news/a20261216VL218/sk-hynix-japan-memory-packaging-plant-subsidies-tsmc.html
+https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html
 https://www.digitimes.com/news/a20261216VL220/donald-trump-nvidia-president-g20-chips.html
 https://www.digitimes.com/news/a20261216VL221/semco-launch-2027-silicon-mlcc.html
 https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html
@@ -365,10 +367,14 @@ https://www.digitimes.com/news/a20261218VL216/micron-dram-manufacturing-capacity
 https://www.digitimes.com/news/a20261218VL217/semco-lg-innotek-substrate-production-capacity.html
 https://www.digitimes.com/news/a20261218VL218/micron-nvidia-chips-accelerator-hbm.html
 https://www.digitimes.com/news/a20261218VL219/lawsuit-development-openai-cybersecurity-anthropic.html
+https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html
+https://www.digitimes.com/news/a20261218VL221/micron-efficiency-ssd-business-nand.html
 https://www.digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html
 https://www.digitimes.com/news/a20261218VL223/catl-military-lawsuit-business-alibaba.html
 https://www.digitimes.com/news/a20261218VL224/samsung-equipment-nand-nand-flash-plant.html
 https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html
+https://www.digitimes.com/news/a20261218VL226/huawei-2027-production-chips-capacity.html
+https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
 https://www.trendforce.com/presscenter/news/20261130-13330.html
