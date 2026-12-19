@@ -99,6 +99,7 @@ https://www.digitimes.com/news/a20261214PD230/taiwan-startup-smart-manufacturing
 https://www.digitimes.com/news/a20261214PD232/samsung-smart-glasses-cybersecurity-security-policy.html
 https://www.digitimes.com/news/a20261214PD233/tsmc-morris-chang-taiwan-growth-expansion.html
 https://www.digitimes.com/news/a20261214PD234/qualcomm-intel-lg-chips-lg-electronics.html
+https://www.digitimes.com/news/a20261214PD235/foxconn-ion-cooling-quantum-computing-technology.html
 https://www.digitimes.com/news/a20261214PD236/intel-production-2027-capacity-manufacturing.html
 https://www.digitimes.com/news/a20261214PD237/nissan-production-manufacturing-equipment-hybrid.html
 https://www.digitimes.com/news/a20261214PD238/security-investigation-materials-equipment-2025.html
@@ -375,6 +376,8 @@ https://www.digitimes.com/news/a20261218VL224/samsung-equipment-nand-nand-flash-
 https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html
 https://www.digitimes.com/news/a20261218VL226/huawei-2027-production-chips-capacity.html
 https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html
+https://www.digitimes.com/news/a20261219VL200/entity-list-taiwan-nvidia-cloud-ubitus.html
+https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
 https://www.trendforce.com/presscenter/news/20261130-13330.html
