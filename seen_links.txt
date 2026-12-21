@@ -357,6 +357,8 @@ https://www.digitimes.com/news/a20261218PD221/taiwan-design-technology-tsmc-gaa.
 https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html
 https://www.digitimes.com/news/a20261218PD223/apple-region-mobile-phone-apps-switch.html
 https://www.digitimes.com/news/a20261218PD224/healthcare-darwin-precisions-shipments-manufacturing-technology.html
+https://www.digitimes.com/news/a20261218PD226/ledtech-led-packaging-equipment-2026.html
+https://www.digitimes.com/news/a20261218PD227/renewable-energy-capacity-electricity-plant-taiwan.html
 https://www.digitimes.com/news/a20261218PD229/ban-automakers-market-2026-security.html
 https://www.digitimes.com/news/a20261218PD230/semiconductors-equipment-usa-china-rare-earth-asml-tsmc.html
 https://www.digitimes.com/news/a20261218PD231/2027-growth-revenue-2026-smart-home.html
@@ -395,6 +397,7 @@ https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsun
 https://www.digitimes.com/news/a20261218VL226/huawei-2027-production-chips-capacity.html
 https://www.digitimes.com/news/a20261218VL227/samsung-equipment-sk-hynix-production-2026.html
 https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html
+https://www.digitimes.com/news/a20261218VL229/samsung-sk-hynix-dram-operating-profit-2027.html
 https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html
 https://www.digitimes.com/news/a20261219PR200/lg-innotek-fc-bga-investment-production-vietnam-subsidiary.html
 https://www.digitimes.com/news/a20261219VL200/entity-list-taiwan-nvidia-cloud-ubitus.html
@@ -416,7 +419,14 @@ https://www.digitimes.com/news/a20261221PD208/accton-logistics-entity-list-trans
 https://www.digitimes.com/news/a20261221PD209/asus-inventory-revenue-2027-business.html
 https://www.digitimes.com/news/a20261221PD210/darwin-precisions-auo-component-cpo-packaging.html
 https://www.digitimes.com/news/a20261221PD211/spacex-development-asic-design-tesla.html
+https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html
+https://www.digitimes.com/news/a20261221PD223/ability-opto-electronics-technology-demand-communications-business-cpo.html
+https://www.digitimes.com/news/a20261221PD224/taiwan-investment-2027-growth-regulation.html
 https://www.digitimes.com/news/a20261221PD225/investment-tesla-texas-production-2026.html
+https://www.digitimes.com/news/a20261221PD228/ubitus-entity-list-nvidia-taiwan-chips.html
+https://www.digitimes.com/news/a20261221PD229/ma-tek-shanghai-testing-equipment-high-end.html
+https://www.digitimes.com/news/a20261221PD230/taiwan-robot-alliance-development-technology.html
+https://www.digitimes.com/news/a20261221PD232/2026-revenue-growth-mcu-shipments.html
 https://www.digitimes.com/news/a20261221VL200/2026-intel-competition-design-packaging.html
 https://www.digitimes.com/news/a20261221VL201/anthropic-claude-opus-llm-flagship.html
 https://www.digitimes.com/news/a20261221VL202/nvidia-sales-chips-equipment.html
@@ -429,8 +439,15 @@ https://www.digitimes.com/news/a20261221VL208/openai-ipo-hardware-2027-apple.htm
 https://www.digitimes.com/news/a20261221VL209/lg-business-robot-nvidia-lg-electronics.html
 https://www.digitimes.com/news/a20261221VL210/samsung-dram-cxmt-revenue-sk-hynix.html
 https://www.digitimes.com/news/a20261221VL211/chips-investigation-semiconductors-nvidia-business.html
+https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html
+https://www.digitimes.com/news/a20261221VL213/ems-market-electronics-manufacturing-price.html
 https://www.digitimes.com/news/a20261221VL214/foxconn-design-tata-motors-manufacturing-2025.html
+https://www.digitimes.com/news/a20261221VL215/data-center-investment-government-infrastructure-data.html
 https://www.digitimes.com/news/a20261221VL217/data-center-telecom-data-chips.html
+https://www.digitimes.com/news/a20261221VL219/samsung-sk-hynix-2026-investment-equipment.html
+https://www.digitimes.com/news/a20261221VL220/micron-expansion-infrastructure-manufacturing-2026.html
+https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html
+https://www.digitimes.com/news/a20261221VL223/sic-resonac-infineon-200mm-materials.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
 https://www.trendforce.com/presscenter/news/20261130-13330.html
