@@ -485,7 +485,16 @@ https://www.digitimes.com/news/a20261222PD221/materials-packaging-cmmt-polarizer
 https://www.digitimes.com/news/a20261222PD222/best-precision-industrial-2027-revenue-demand-business.html
 https://www.digitimes.com/news/a20261222PD223/ene-nre-mcu-2027-inspection.html
 https://www.digitimes.com/news/a20261222PD224/shipments-2027-2026-brand-apple.html
+https://www.digitimes.com/news/a20261222PD225/data-aleees-fuel-lithium-production.html
 https://www.digitimes.com/news/a20261222PD226/demand-twm-systex-management-technology.html
+https://www.digitimes.com/news/a20261222PD228/ledlink-optics-automotive-lens-maker-cooling-business.html
+https://www.digitimes.com/news/a20261222PD229/kinpo-ces-2027-automotive-odm-smart-cockpit.html
+https://www.digitimes.com/news/a20261222PD230/mediatek-startup-technology-investment-2026.html
+https://www.digitimes.com/news/a20261222PD232/sony-camera-lens-lens-maker-market.html
+https://www.digitimes.com/news/a20261222PD233/murata-mlcc-capacity-production-demand.html
+https://www.digitimes.com/news/a20261222PD235/moea-taiwan-chips-design-ai-chip.html
+https://www.digitimes.com/news/a20261222PD236/foxconn-kawasaki-robot-subsidiary-data.html
+https://www.digitimes.com/news/a20261222PD238/yageo-passive-component-cybersecurity-data.html
 https://www.digitimes.com/news/a20261222VL200/chips-sales-exports-netherlands.html
 https://www.digitimes.com/news/a20261222VL201/anthropic-opus-claude-shipping-3d.html
 https://www.digitimes.com/news/a20261222VL202/quantum-processor-hardware-exports-supplier.html
@@ -505,6 +514,9 @@ https://www.digitimes.com/news/a20261222VL215/china-ai-chip-scandal-business-cap
 https://www.digitimes.com/news/a20261222VL216/sk-hynix-nand-data-production-nand-flash.html
 https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html
 https://www.digitimes.com/news/a20261222VL220/data-center-equipment-anthropic-ipo-financing.html
+https://www.digitimes.com/news/a20261222VL221/data-center-cloud-chips-business-entity-list.html
+https://www.digitimes.com/news/a20261222VL224/longsys-electronics-lpddr-memory-module-pc.html
+https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
 https://www.trendforce.com/presscenter/news/20261130-13330.html
