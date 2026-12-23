@@ -471,8 +471,12 @@ https://www.digitimes.com/news/a20261221VL220/micron-expansion-infrastructure-ma
 https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html
 https://www.digitimes.com/news/a20261221VL223/sic-resonac-infineon-200mm-materials.html
 https://www.digitimes.com/news/a20261222PD200/globalwafers-capacity-micron-demand-2027.html
+https://www.digitimes.com/news/a20261222PD201/israel-taiwan-academia-sinica-technology-talent.html?chid=10
+https://www.digitimes.com/news/a20261222PD202/pwc-ai-inference-data-center-2026-2030.html
 https://www.digitimes.com/news/a20261222PD203/financing-government-taiwan-investment-chips.html
 https://www.digitimes.com/news/a20261222PD204/glass-substrate-packaging-substrate-technology-2026.html
+https://www.digitimes.com/news/a20261222PD205/security-government-2027-policy.html
+https://www.digitimes.com/news/a20261222PD206/2026-technology-aircraft-personnel-partnership.html
 https://www.digitimes.com/news/a20261222PD207/swancor-materials-production-2027-demand.html
 https://www.digitimes.com/news/a20261222PD209/eda-revenue-synopsys-business-design.html
 https://www.digitimes.com/news/a20261222PD210/materials-taiwan-joint-venture-aemc-manufacturing.html
@@ -481,6 +485,7 @@ https://www.digitimes.com/news/a20261222PD212/nvidia-huawei-mediatek-novatek-chi
 https://www.digitimes.com/news/a20261222PD213/probe-card-ai-chip-testing-capacity.html
 https://www.digitimes.com/news/a20261222PD214/data-center-2030-startup-commercial-data.html
 https://www.digitimes.com/news/a20261222PD215/jensen-huang-nvidia-ceo-security-technology.html
+https://www.digitimes.com/news/a20261222PD216/demand-growth-2025-2026-production-capacity.html
 https://www.digitimes.com/news/a20261222PD217/coplus-automotive-supplier-certification-revenue.html
 https://www.digitimes.com/news/a20261222PD218/tsmc-china-automotive-chipmakers-production-2027.html
 https://www.digitimes.com/news/a20261222PD219/hbm-hybrid-bonding-adoption-manufacturing.html
@@ -501,6 +506,8 @@ https://www.digitimes.com/news/a20261222PD235/moea-taiwan-chips-design-ai-chip.h
 https://www.digitimes.com/news/a20261222PD236/foxconn-kawasaki-robot-subsidiary-data.html
 https://www.digitimes.com/news/a20261222PD237/design-minimax-eda-accelerator-55nm.html
 https://www.digitimes.com/news/a20261222PD238/yageo-passive-component-cybersecurity-data.html
+https://www.digitimes.com/news/a20261222PD239/taiwan-shipments-europe-asia-moea.html
+https://www.digitimes.com/news/a20261222PD240/materials-gross-margin-packaging-revenue-2026.html
 https://www.digitimes.com/news/a20261222VL200/chips-sales-exports-netherlands.html
 https://www.digitimes.com/news/a20261222VL201/anthropic-opus-claude-shipping-3d.html
 https://www.digitimes.com/news/a20261222VL202/quantum-processor-hardware-exports-supplier.html
@@ -522,8 +529,12 @@ https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silico
 https://www.digitimes.com/news/a20261222VL220/data-center-equipment-anthropic-ipo-financing.html
 https://www.digitimes.com/news/a20261222VL221/data-center-cloud-chips-business-entity-list.html
 https://www.digitimes.com/news/a20261222VL224/longsys-electronics-lpddr-memory-module-pc.html
+https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html
 https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html
+https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html
 https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html
+https://www.digitimes.com/news/a20261223VL200/nvidia-infrastructure-ceo-jensen-huang-technology.html
+https://www.digitimes.com/news/a20261223VL201/intel-nvidia-shipments-profit-chips.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
 https://www.trendforce.com/presscenter/news/20261130-13330.html
