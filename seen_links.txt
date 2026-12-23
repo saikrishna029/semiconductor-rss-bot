@@ -547,11 +547,18 @@ https://www.digitimes.com/news/a20261223PD211/liquid-cooling-demand-taiwan-2027-
 https://www.digitimes.com/news/a20261223PD212/capacity-chips-materials-packaging-demand.html
 https://www.digitimes.com/news/a20261223PD213/ic-design-asic-chips-china-export-restrictions-2026.html
 https://www.digitimes.com/news/a20261223PD214/applied-materials-asml-lam-research-tokyo-electron-equipment-sales.html
+https://www.digitimes.com/news/a20261223PD215/data-data-center-financing-demand.html
 https://www.digitimes.com/news/a20261223PD217/lg-display-panel-oled-tv-cost-manufacturing.html
 https://www.digitimes.com/news/a20261223PD218/exports-taiwan-2027-electronic-components-growth.html
+https://www.digitimes.com/news/a20261223PD219/exports-2026-bloomberg-2027-donald-trump.html?chid=10
+https://www.digitimes.com/news/a20261223PD220/mexico-taiwan-ai-server-chips-exports-trade-deficit.html
+https://www.digitimes.com/news/a20261223PD221.html
 https://www.digitimes.com/news/a20261223PD222/kinsus-capex-abf-substrate-capacity-2027.html
 https://www.digitimes.com/news/a20261223PD225/production-chips-intel-skywater-military.html
+https://www.digitimes.com/news/a20261223PD228/openai-anthropic-technology-competition-government.html
 https://www.digitimes.com/news/a20261223PD230/data-center-infrastructure-electricity-business-digitimes-2026.html?chid=12
+https://www.digitimes.com/news/a20261223PD235/2027-budget-nvidia-rapidus.html
+https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html
 https://www.digitimes.com/news/a20261223VL200/nvidia-infrastructure-ceo-jensen-huang-technology.html
 https://www.digitimes.com/news/a20261223VL201/intel-nvidia-shipments-profit-chips.html
 https://www.digitimes.com/news/a20261223VL202/beijing-cxmt-chips-security-production.html
@@ -565,6 +572,8 @@ https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-pr
 https://www.digitimes.com/news/a20261223VL212/cxmt-dram-chip-supply-equipment.html
 https://www.digitimes.com/news/a20261223VL214/anthropic-ai-agent-development-cybersecurity.html
 https://www.digitimes.com/news/a20261223VL215/rare-earth-exports-gallium-beijing-2026.html
+https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html
+https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
 https://www.trendforce.com/presscenter/news/20261130-13330.html
