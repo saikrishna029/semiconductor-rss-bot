@@ -359,6 +359,7 @@ https://www.digitimes.com/news/a20261218PD221/taiwan-design-technology-tsmc-gaa.
 https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html
 https://www.digitimes.com/news/a20261218PD223/apple-region-mobile-phone-apps-switch.html
 https://www.digitimes.com/news/a20261218PD224/healthcare-darwin-precisions-shipments-manufacturing-technology.html
+https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html
 https://www.digitimes.com/news/a20261218PD226/ledtech-led-packaging-equipment-2026.html
 https://www.digitimes.com/news/a20261218PD227/renewable-energy-capacity-electricity-plant-taiwan.html
 https://www.digitimes.com/news/a20261218PD228/market-re100-taiwan-electricity-2026.html
@@ -469,6 +470,7 @@ https://www.digitimes.com/news/a20261221VL217/data-center-telecom-data-chips.htm
 https://www.digitimes.com/news/a20261221VL219/samsung-sk-hynix-2026-investment-equipment.html
 https://www.digitimes.com/news/a20261221VL220/micron-expansion-infrastructure-manufacturing-2026.html
 https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html
+https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html
 https://www.digitimes.com/news/a20261221VL223/sic-resonac-infineon-200mm-materials.html
 https://www.digitimes.com/news/a20261222PD200/globalwafers-capacity-micron-demand-2027.html
 https://www.digitimes.com/news/a20261222PD201/israel-taiwan-academia-sinica-technology-talent.html?chid=10
@@ -534,6 +536,7 @@ https://www.digitimes.com/news/a20261222VL224/longsys-electronics-lpddr-memory-m
 https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html
 https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html
 https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html
+https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html
 https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html
 https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html
 https://www.digitimes.com/news/a20261223PD201/edt-plant-production-two-wheeler-equipment.html
