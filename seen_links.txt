@@ -542,7 +542,9 @@ https://www.digitimes.com/news/a20261223PD203/data-blockchain.html
 https://www.digitimes.com/news/a20261223PD204/quanta-barry-lam-president-business-chairman.html
 https://www.digitimes.com/news/a20261223PD205/boe-apple-ipad-air-production-launch.html
 https://www.digitimes.com/news/a20261223PD206/market-2027-gateway-shipments-2026.html
+https://www.digitimes.com/news/a20261223PD207/plant-automotive-sales-design-supply-chain.html
 https://www.digitimes.com/news/a20261223PD208/equipment-chipmakers-smic-2025-2026.html
+https://www.digitimes.com/news/a20261223PD209/production-chips-packaging-copper-technology.html
 https://www.digitimes.com/news/a20261223PD211/liquid-cooling-demand-taiwan-2027-2026.html
 https://www.digitimes.com/news/a20261223PD212/capacity-chips-materials-packaging-demand.html
 https://www.digitimes.com/news/a20261223PD213/ic-design-asic-chips-china-export-restrictions-2026.html
@@ -555,10 +557,15 @@ https://www.digitimes.com/news/a20261223PD220/mexico-taiwan-ai-server-chips-expo
 https://www.digitimes.com/news/a20261223PD221.html
 https://www.digitimes.com/news/a20261223PD222/kinsus-capex-abf-substrate-capacity-2027.html
 https://www.digitimes.com/news/a20261223PD225/production-chips-intel-skywater-military.html
+https://www.digitimes.com/news/a20261223PD227/topco-packaging-demand-ai-chip-supplier.html
 https://www.digitimes.com/news/a20261223PD228/openai-anthropic-technology-competition-government.html
+https://www.digitimes.com/news/a20261223PD229/sic-packaging-supply-chain-12-inch-demand.html
 https://www.digitimes.com/news/a20261223PD230/data-center-infrastructure-electricity-business-digitimes-2026.html?chid=12
+https://www.digitimes.com/news/a20261223PD233/sk-hynix-data-center-silicon-valley-ai-chip-performance.html
+https://www.digitimes.com/news/a20261223PD234/shipments-ces-2027-industrial-management.html
 https://www.digitimes.com/news/a20261223PD235/2027-budget-nvidia-rapidus.html
 https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html
+https://www.digitimes.com/news/a20261223PD238/samsung-exynos-ap-cpu-performance.html
 https://www.digitimes.com/news/a20261223VL200/nvidia-infrastructure-ceo-jensen-huang-technology.html
 https://www.digitimes.com/news/a20261223VL201/intel-nvidia-shipments-profit-chips.html
 https://www.digitimes.com/news/a20261223VL202/beijing-cxmt-chips-security-production.html
@@ -567,6 +574,7 @@ https://www.digitimes.com/news/a20261223VL204/nvidia-chips-2025.html
 https://www.digitimes.com/news/a20261223VL205/google-alphabet-search-engine-advertising-revenue-growth-2026.html
 https://www.digitimes.com/news/a20261223VL206/government-data-center-technology-2027-hardware.html
 https://www.digitimes.com/news/a20261223VL207/ibiden-nvidia-capacity-substrate-supplier.html
+https://www.digitimes.com/news/a20261223VL209/government-sk-telecom-performance.html
 https://www.digitimes.com/news/a20261223VL210/robot-e-commerce-business.html
 https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html
 https://www.digitimes.com/news/a20261223VL212/cxmt-dram-chip-supply-equipment.html
