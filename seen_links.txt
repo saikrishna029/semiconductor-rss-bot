@@ -448,6 +448,7 @@ https://www.digitimes.com/news/a20261221PD232/2026-revenue-growth-mcu-shipments.
 https://www.digitimes.com/news/a20261221PD234/apex-fire-pcb-production-thailand.html
 https://www.digitimes.com/news/a20261221PD235/smic-eda-2026-design-technology.html
 https://www.digitimes.com/news/a20261221PD236/bspdn-design-gaa-wafer.html
+https://www.digitimes.com/news/a20261221PD237/foxconn-battery--charging-design-demand-lithium-materials.html
 https://www.digitimes.com/news/a20261221PD238/quanta-president-chairman-business.html
 https://www.digitimes.com/news/a20261221VL200/2026-intel-competition-design-packaging.html
 https://www.digitimes.com/news/a20261221VL201/anthropic-claude-opus-llm-flagship.html
@@ -533,6 +534,7 @@ https://www.digitimes.com/news/a20261222VL216/sk-hynix-nand-data-production-nand
 https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html
 https://www.digitimes.com/news/a20261222VL220/data-center-equipment-anthropic-ipo-financing.html
 https://www.digitimes.com/news/a20261222VL221/data-center-cloud-chips-business-entity-list.html
+https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html
 https://www.digitimes.com/news/a20261222VL224/longsys-electronics-lpddr-memory-module-pc.html
 https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html
 https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html
