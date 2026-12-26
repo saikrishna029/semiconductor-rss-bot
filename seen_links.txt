@@ -4,6 +4,7 @@ https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-s
 https://www.digitimes.com/news/a20261209PD235/ai-server-pcb-hdi-high-end-2027.html
 https://www.digitimes.com/news/a20261209PD237/nvidia-jensen-huang-antitrust-security.html
 https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html
+https://www.digitimes.com/news/a20261209VL236/anthropic-spacex-openai-2026-xai.html
 https://www.digitimes.com/news/a20261210PD206/taiwan-exports-economy-2026-semiconductors.html
 https://www.digitimes.com/news/a20261210PD211/software-revenue-automakers-development-investment.html
 https://www.digitimes.com/news/a20261210PD212/2026-adoption-silicon-valley-startup-production.html
@@ -551,6 +552,7 @@ https://www.digitimes.com/news/a20261223PD206/market-2027-gateway-shipments-2026
 https://www.digitimes.com/news/a20261223PD207/plant-automotive-sales-design-supply-chain.html
 https://www.digitimes.com/news/a20261223PD208/equipment-chipmakers-smic-2025-2026.html
 https://www.digitimes.com/news/a20261223PD209/production-chips-packaging-copper-technology.html
+https://www.digitimes.com/news/a20261223PD210/robot-2026-startup.html
 https://www.digitimes.com/news/a20261223PD211/liquid-cooling-demand-taiwan-2027-2026.html
 https://www.digitimes.com/news/a20261223PD212/capacity-chips-materials-packaging-demand.html
 https://www.digitimes.com/news/a20261223PD213/ic-design-asic-chips-china-export-restrictions-2026.html
@@ -599,10 +601,12 @@ https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-product
 https://www.digitimes.com/news/a20261223VL217/doosan-demand-production-2026-financing.html
 https://www.digitimes.com/news/a20261223VL218/samsung-cooling-data-center-lg-lg-electronics.html
 https://www.digitimes.com/news/a20261223VL219/expansion-production-2027-manufacturing-sk-hynix.html
+https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html
 https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html
 https://www.digitimes.com/news/a20261224PD200/eternal-materials-earnings-materials-capacity-2026.html
 https://www.digitimes.com/news/a20261224PD201/intel-market-chips-nvidia-capacity.html
 https://www.digitimes.com/news/a20261224PD202/shanghai-subsidies-startup-policy-development.html?chid=10
+https://www.digitimes.com/news/a20261224PD203/tsang-yow-plant-shipments-equipment-automotive.html
 https://www.digitimes.com/news/a20261224PD204/2027-production-revenue-2026-2025.html
 https://www.digitimes.com/news/a20261224PD205/eu-tesla-bmw-europe-2027.html
 https://www.digitimes.com/news/a20261224PD206/sdc-patent-tcl-csot-patent-infringement.html
@@ -622,6 +626,7 @@ https://www.digitimes.com/news/a20261224PD221/accton-supply-chain-shipments-aws-
 https://www.digitimes.com/news/a20261224PD222/polytronics-technology-subsidiary-performance-embedded-2026.html
 https://www.digitimes.com/news/a20261224PD224/2026-demand-growth-market-revenue.html
 https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html
+https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html
 https://www.digitimes.com/news/a20261224PD227/data-investment-equipment-abb-plant.html
 https://www.digitimes.com/news/a20261224PD228/technology-display-robot-foldable-automotive.html
 https://www.digitimes.com/news/a20261224VL200/equipment-beijing-sales-exports.html?chid=10
@@ -642,6 +647,7 @@ https://www.digitimes.com/news/a20261224VL216/hardware-kioxia-nand-flash-data-te
 https://www.digitimes.com/news/a20261224VL217/asml-duv-sales-dutch.html
 https://www.digitimes.com/news/a20261224VL218/materials-production.html
 https://www.digitimes.com/news/a20261224VL219/openai-2027-revenue-ipo-capacity.html
+https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html
 https://www.digitimes.com/news/a20261224VL222/beijing-wto-2025-equipment.html
 https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html
 https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html
