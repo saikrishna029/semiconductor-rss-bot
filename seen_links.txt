@@ -497,6 +497,7 @@ https://www.digitimes.com/news/a20261222PD216/demand-growth-2025-2026-production
 https://www.digitimes.com/news/a20261222PD217/coplus-automotive-supplier-certification-revenue.html
 https://www.digitimes.com/news/a20261222PD218/tsmc-china-automotive-chipmakers-production-2027.html
 https://www.digitimes.com/news/a20261222PD219/hbm-hybrid-bonding-adoption-manufacturing.html
+https://www.digitimes.com/news/a20261222PD220/foxconn-capacity-production-kaohsiung-development.html
 https://www.digitimes.com/news/a20261222PD221/materials-packaging-cmmt-polarizer-production.html
 https://www.digitimes.com/news/a20261222PD222/best-precision-industrial-2027-revenue-demand-business.html
 https://www.digitimes.com/news/a20261222PD223/ene-nre-mcu-2027-inspection.html
@@ -605,6 +606,7 @@ https://www.digitimes.com/news/a20261223VL218/samsung-cooling-data-center-lg-lg-
 https://www.digitimes.com/news/a20261223VL219/expansion-production-2027-manufacturing-sk-hynix.html
 https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html
 https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html
+https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html
 https://www.digitimes.com/news/a20261224PD200/eternal-materials-earnings-materials-capacity-2026.html
 https://www.digitimes.com/news/a20261224PD201/intel-market-chips-nvidia-capacity.html
 https://www.digitimes.com/news/a20261224PD202/shanghai-subsidies-startup-policy-development.html?chid=10
@@ -645,6 +647,7 @@ https://www.digitimes.com/news/a20261224VL206/supply-chain-2024.html
 https://www.digitimes.com/news/a20261224VL207/huali-technology-shanghai-grace-semiconductor-manufacturing-capacity.html
 https://www.digitimes.com/news/a20261224VL208/nvidia-industrial-alliance-commercial-spacex.html
 https://www.digitimes.com/news/a20261224VL209/beijing-2025-equipment-2027.html
+https://www.digitimes.com/news/a20261224VL210/2026-deepseek-price.html
 https://www.digitimes.com/news/a20261224VL211/samsung-sk-hynix-2028-demand-technology.html
 https://www.digitimes.com/news/a20261224VL212/sk-hynix-investment-2027-manufacturing-demand.html
 https://www.digitimes.com/news/a20261224VL213/beijing-capacity-inp-data-2026.html
@@ -654,6 +657,7 @@ https://www.digitimes.com/news/a20261224VL216/hardware-kioxia-nand-flash-data-te
 https://www.digitimes.com/news/a20261224VL217/asml-duv-sales-dutch.html
 https://www.digitimes.com/news/a20261224VL218/materials-production.html
 https://www.digitimes.com/news/a20261224VL219/openai-2027-revenue-ipo-capacity.html
+https://www.digitimes.com/news/a20261224VL220/ai-chip-hbm-dram-technology-capacity.html
 https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html
 https://www.digitimes.com/news/a20261224VL222/beijing-wto-2025-equipment.html
 https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html
@@ -662,6 +666,10 @@ https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-pro
 https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html
 https://www.digitimes.com/news/a20261224VL228/samsung-csot-tcl-galaxy-2027.html
 https://www.digitimes.com/news/a20261224VL230/mediatek-rick-tsai-2026-performance-earnings.html
+https://www.digitimes.com/news/a20261227VL200/electronics-investment-demand-localization-manufacturing.html
+https://www.digitimes.com/news/a20261228PD200/nvidia-hardware-sales-equipment-government.html
+https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html
+https://www.digitimes.com/news/a20261228VL201/sales-chips-president-donald-trump.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
 https://www.trendforce.com/presscenter/news/20261130-13330.html
