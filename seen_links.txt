@@ -691,6 +691,7 @@ https://www.digitimes.com/news/a20261228PD214/arm-cpu-agi-qualcomm-nvidia.html
 https://www.digitimes.com/news/a20261228PD218/2027-bloomberg-beijing-capacity-donald-trump.html?chid=10
 https://www.digitimes.com/news/a20261228PD220/google-gemini-deepmind-cybersecurity-anthropic.html
 https://www.digitimes.com/news/a20261228PD224/war-taiwan-donald-trump-stan-shih-chips.html
+https://www.digitimes.com/news/a20261228PD225/sdc-cover-glass-patent-panel-technology.html
 https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html
 https://www.digitimes.com/news/a20261228VL201/sales-chips-president-donald-trump.html
 https://www.digitimes.com/news/a20261228VL202/samsung-data-supplier-investigation-business.html
@@ -706,6 +707,7 @@ https://www.digitimes.com/news/a20261228VL211/cerebras-ipo-hardware-equipment-20
 https://www.digitimes.com/news/a20261228VL212/nvidia-asia-chips-asus-digitimes.html
 https://www.digitimes.com/news/a20261228VL214/equipment-taiwan-sk-hynix-tsmc.html
 https://www.digitimes.com/news/a20261228VL217/sk-hynix-taiwan-tsmc-hbm-development.html
+https://www.digitimes.com/news/a20261228VL219/chips-supplier-software-industrial-business.html
 https://www.digitimes.com/news/a20261228VL223/beijing.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
