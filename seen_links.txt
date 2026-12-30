@@ -743,6 +743,7 @@ https://www.digitimes.com/news/a20261229PD203/mistral-ai-startup-data-testing-ap
 https://www.digitimes.com/news/a20261229PD204/samsung-gaming-monitor-msi-asus.html
 https://www.digitimes.com/news/a20261229PD205/oppo-2027-competition-taiwan-design.html
 https://www.digitimes.com/news/a20261229PD206/data-taiwan-nstc-electricity-development.html
+https://www.digitimes.com/news/a20261229PD207/taiwan-materials-data.html
 https://www.digitimes.com/news/a20261229PD208/cybersecurity-taiwan-equipment-data-2027.html
 https://www.digitimes.com/news/a20261229PD209/goertek-microled-ar-vr-hardware.html
 https://www.digitimes.com/news/a20261229PD210/exports-2027-market-investment-2026.html
@@ -809,8 +810,10 @@ https://www.digitimes.com/news/a20261230PD212/competition-waffer-sales-market-20
 https://www.digitimes.com/news/a20261230PD213/2027-2028-electronics-market-price.html
 https://www.digitimes.com/news/a20261230PD214/taiwan-growth-expansion-development.html
 https://www.digitimes.com/news/a20261230PD215/foxtron-licensing-2028-revenue-market.html
+https://www.digitimes.com/news/a20261230PD217/demand-robot-growth-component-sales.html
 https://www.digitimes.com/news/a20261230PD218/mexico-boe-fire-tv-plant.html
 https://www.digitimes.com/news/a20261230PD219/hyundai-autonomous-driving-nvidia-development-silicon-valley.html
+https://www.digitimes.com/news/a20261230PD222/celxpert-2026-shipments-taiwan-revenue.html
 https://www.digitimes.com/news/a20261230PD223/refurbished-shipments-2027-market-2026.html
 https://www.digitimes.com/news/a20261230PD224/data-center-aidc-electricity-price.html
 https://www.digitimes.com/news/a20261230PD225/ces-tta-taiwan-supply-chain-2027.html
