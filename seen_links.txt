@@ -693,6 +693,7 @@ https://www.digitimes.com/news/a20261228PD208/tesla-robotaxi-ceo-elon-musk-austi
 https://www.digitimes.com/news/a20261228PD209/hkc-csot-tv-panel-tcl-tv.html
 https://www.digitimes.com/news/a20261228PD210/2027-government-budget-chips-rapidus.html
 https://www.digitimes.com/news/a20261228PD211/samsung-design-2nm-mobile-development.html
+https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html
 https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html
 https://www.digitimes.com/news/a20261228PD214/arm-cpu-agi-qualcomm-nvidia.html
 https://www.digitimes.com/news/a20261228PD215.html
@@ -709,9 +710,11 @@ https://www.digitimes.com/news/a20261228PD225/sdc-cover-glass-patent-panel-techn
 https://www.digitimes.com/news/a20261228PD226/horizon-robotics-byd-investment-2026-supply-chain.html
 https://www.digitimes.com/news/a20261228PD227/taiwan-silicon-photonics-growth-transmission.html
 https://www.digitimes.com/news/a20261228PD228/taiwan-silicon-photonics-testing-development.html
+https://www.digitimes.com/news/a20261228PD229/taiwan-legal-development-nstc-talent.html
 https://www.digitimes.com/news/a20261228PD230/pcb-demand-production-high-end-taiwan.html
 https://www.digitimes.com/news/a20261228PD231/pcb-tpca-production-2027-growth.html
 https://www.digitimes.com/news/a20261228PD232/delta-electronics-expansion-production-2027-data.html
+https://www.digitimes.com/news/a20261228PD233/nvidia-2027-taiwan-ceo-jensen-huang.html
 https://www.digitimes.com/news/a20261228PD234/taiwan-cybersecurity-supply-chain-esmt-innodisk.html
 https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html
 https://www.digitimes.com/news/a20261228VL201/sales-chips-president-donald-trump.html
@@ -883,6 +886,8 @@ https://www.digitimes.com/news/a20261231VL204/patent-apple-sensor-technology-iph
 https://www.digitimes.com/news/a20261231VL205/shanghai-capacity-2030-chips-2026.html
 https://www.digitimes.com/news/a20261231VL206/fujitsu-government-quantum-computing-investment-demand.html
 https://www.digitimes.com/news/a20261231VL207/tcl-12-inch-wafer-capacity-expansion.html
+https://www.digitimes.com/news/a20261231VL209/taiwan-revenue-supply-chain-nvidia-growth.html
+https://www.digitimes.com/news/a20261231VL210/equipment-growth-revenue-demand-sales.html
 https://www.digitimes.com/news/a20261231VL211/2026-market-demand-data-pc.html
 https://www.digitimes.com/news/a20261231VL213/xiaomi-robot-data-training.html
 https://www.digitimes.com/news/a20261231VL214/openai-plant-2026-cost-broadcom.html
