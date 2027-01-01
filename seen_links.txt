@@ -849,6 +849,7 @@ https://www.digitimes.com/news/a20261230VL206/spacex-starlink-fcc-communications
 https://www.digitimes.com/news/a20261230VL207/samsung-nand-sk-hynix-2027-expansion.html
 https://www.digitimes.com/news/a20261230VL208/equipment-glass-substrate-laser-production-packaging.html
 https://www.digitimes.com/news/a20261230VL209/tsmc-manufacturing-revenue-commercial-industrial.html
+https://www.digitimes.com/news/a20261230VL210/ai-chip-cuda-design-efficiency-hardware.html
 https://www.digitimes.com/news/a20261230VL211/hanmi-hbm-hybrid-bonding-equipment-development-testing.html
 https://www.digitimes.com/news/a20261230VL212/huawei-2027-ai-chip-business-chips.html
 https://www.digitimes.com/news/a20261230VL213/india-packaging-capacity-production-2027.html
@@ -856,10 +857,12 @@ https://www.digitimes.com/news/a20261230VL214/broadcom-oracle-openai-chips-finan
 https://www.digitimes.com/news/a20261230VL215/sdc-oledos-ar-glasses-market-ar.html
 https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html
 https://www.digitimes.com/news/a20261230VL217/samsung-2027-labor-chairman-operating-profit.html
+https://www.digitimes.com/news/a20261230VL218/chips-financing-growth-2026-infrastructure.html
 https://www.digitimes.com/news/a20261230VL219/sk-hynix-fab-infrastructure-production-investment.html
 https://www.digitimes.com/news/a20261231PD200/pcb-dynamic-expansion-2027-high-end.html
 https://www.digitimes.com/news/a20261231PD201/samsung-sdi-stellantis-production-joint-venture-market.html
 https://www.digitimes.com/news/a20261231PD202/demand-hbm-capacity-2028-ai-inference.html
+https://www.digitimes.com/news/a20261231PD203/adoption-moea-data-digital-transformation-2026.html
 https://www.digitimes.com/news/a20261231PD204/taiwan-2026-economic-growth-forecast-gdp.html
 https://www.digitimes.com/news/a20261231PD205/samsung-security-genai-data-information-security.html
 https://www.digitimes.com/news/a20261231PD206/cybersecurity-government-infrastructure-manufacturing-2027.html
@@ -877,6 +880,7 @@ https://www.digitimes.com/news/a20261231PD218/huawei-chips-nvidia-deepseek-2026.
 https://www.digitimes.com/news/a20261231PD220/cxmt-huawei-duv-technology-advanced-process.html
 https://www.digitimes.com/news/a20261231PD222/naver-finance-market-merger-online.html
 https://www.digitimes.com/news/a20261231PD223/equipment-asml-wafer-duv-materials.html
+https://www.digitimes.com/news/a20261231PD231/xiaomi-2027-2026-chips-development.html
 https://www.digitimes.com/news/a20261231PD233/delta-electronics-chairman-taiwan-taipei-2026.html
 https://www.digitimes.com/news/a20261231VL200/sk-hynix-duv-asml-production-equipment.html
 https://www.digitimes.com/news/a20261231VL201/intel-ceo-startup-cpu-amd.html
@@ -895,10 +899,13 @@ https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-ex
 https://www.digitimes.com/news/a20261231VL218/2026-2027-chips-nvidia.html
 https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html
 https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html
+https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html
+https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html
 https://www.digitimes.com/news/a20261231VL224/nvidia-supermicro-data-sales-region.html
 https://www.digitimes.com/news/a20261231VL225/delta-electronics-chairman-2024-2012-management.html
 https://www.digitimes.com/news/a20261231VL226/shipments-data-center-chips-investment-2026.html
 https://www.digitimes.com/news/a20261231VL227/donald-trump-automotive-hardware-technology-software.html
+https://www.digitimes.com/news/a20261231VL229/sk-hynix-dram-nand-technology-cost.html
 https://www.digitimes.com/news/a20261231VL230/gpu-capacity-stark.html
 https://www.trendforce.com/presscenter/news/20261125-13321.html
 https://www.trendforce.com/presscenter/news/20261127-13327.html
